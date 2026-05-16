@@ -1,0 +1,12 @@
+# Cotizador PCS
+
+Listo para publicar como sitio estático.
+
+## Incluye
+- Carga del catálogo desde `inventario1.xlsx`
+- Respaldo en `productos.json`
+- Búsqueda, filtros y cotización editable
+- Impresión y exportación JSON
+
+## Publicación
+Sube el contenido completo del ZIP a tu repositorio y publícalo como sitio estático.
